@@ -1,1 +1,1 @@
-Welcome to the MinskJS-Flow-Guides wiki!
+# Руководства по процессам организации и проведения митапов MinskJS
